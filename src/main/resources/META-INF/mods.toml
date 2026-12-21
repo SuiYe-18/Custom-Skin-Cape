@@ -1,0 +1,49 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+
+license="LGPL-3.0-only"
+
+[[mods]]
+    modId="customskincape"
+    version="${file.jarVersion}"
+    displayName="Custom Skin & Cape"
+    authors="SuiYe_TR"
+    credits="SuiYe_TR"
+    logoFile="icon.png"
+    description='''Custom Skin & Cape lets every player use their own PNG files as a Minecraft skin and cape.
+
+Drop a 64 × 64 or 64 × 32 PNG into config/customskincape/skins (or a 64 × 32 cape into config/customskincape/capes), reload the folder and apply it in game. The change takes effect instantly, no relogging and no account edits.
+
+Multiplayer: when the server also runs Custom Skin & Cape, your skin and cape are sent to the server and shared with everyone who has the mod installed. On a server without the mod the game falls back to local-only mode and keeps working normally.
+
+Ships with US English and Simplified Chinese (zh_cn) translations.
+
+Licensed under the GNU Lesser General Public License v3.0.'''
+
+[[dependencies.customskincape]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.customskincape]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.customskincape]]
+    modId="cloth_config"
+    mandatory=false
+    versionRange="[11.1.106,)"
+    ordering="AFTER"
+    side="CLIENT"
+
+[[dependencies.customskincape]]
+    modId="yet_another_config_lib_v3"
+    mandatory=false
+    versionRange="[3.0,)"
+    ordering="AFTER"
+    side="CLIENT"
