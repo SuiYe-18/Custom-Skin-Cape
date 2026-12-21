@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.suiyetr.customskincape.mixin",
+  "compatibilityLevel": "JAVA_17",
+  "refmap": "customskincape-refmap.json",
+  "client": [
+    "PlayerRendererMixin",
+    "AbstractClientPlayerMixin",
+    "ScreenAccess",
+    "LivingEntityRendererAccess"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "customskincape",
+  "version": "${version}",
+  "name": "Custom Skin & Cape",
+  "description": "Use any PNG on your disk as your skin or cape. Instant apply, no re-login, real HD up to 2048x2048, a drag-and-drop library with a rotating 3D preview, and optional multiplayer sharing when the server runs the mod too.",
+  "authors": [
+    "SuiYe_TR"
+  ],
+  "contact": {},
+  "license": "LGPL-3.0-only",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.suiyetr.customskincape.CustomSkinCape"
+    ],
+    "client": [
+      "com.suiyetr.customskincape.client.CustomSkinCapeClient"
+    ],
+    "modmenu": [
+      "com.suiyetr.customskincape.client.compat.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "customskincape.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.20.1",
+    "java": ">=17"
+  },
+  "suggests": {
+    "cloth-config": "*",
+    "yacl": "*",
+    "skinlayers3d": "*",
+    "customskinloader": "*",
+    "modmenu": "*"
+  }
+}
